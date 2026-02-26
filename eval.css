@@ -1,0 +1,47 @@
+.contenu {
+    display: flex;
+}
+
+.boxA {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+}
+
+.boxA:hover {
+    transition:linear;
+    transition-duration: 5s;
+    background-color: green;
+    transform: translate(620px,-100px);
+}
+
+.boxB {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.boxB:hover {
+    transform: translate(-200px,200px);
+    transition: linear;
+    transition-duration: 3s;
+}
+
+.boxC {
+    width: 200px;
+    height:200px;
+    background-color: green;
+}
+
+
+.boxC:hover {
+    background-color: yellow;
+    animation: spin 2s linear infinite;
+} 
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+           
